@@ -17,6 +17,6 @@ app.use(cookieParser());
 // Using Routes
 app.use("/api/auth",authRoutes);
 app.use("/api/chat",chatRoutes);
-app.use("/api", testRoutes);
+app.use("/api/test", testRoutes);
 
 module.exports = app;
