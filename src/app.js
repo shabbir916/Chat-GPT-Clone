@@ -4,7 +4,7 @@ const cookieParser = require("cookie-parser");
 // Routes
 const authRoutes = require("./routes/auth.routes");
 const chatRoutes = require("./routes/chat.routes");
-
+const testRoutes = require("./routes/test.routes")
 
 const app = express();
 
